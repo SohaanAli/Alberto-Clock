@@ -67,11 +67,13 @@ a {
 }
 
 .effect-2 {
-  transition: transform 0.3s ease;
+  transition: transform 1.5s ease;
 }
 
 .effect-2:hover {
   transform: scale(1.05);
+  outline: 2px solid #d4af37;
+  outline-offset: 4px;
 }
 
 @media (max-width: 575.98px) {
